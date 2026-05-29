@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: push
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/gemaning?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false
+    username: root
+    password:
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 10MB
+  web:
+    resources:
+      static-locations: classpath:/static/,file:uploads/
+      # 让文件夹 uploads/ 下的资源以 /uploads/** 的形式对外提供
+      static-path-pattern: /uploads/**
+  sql:
+    init:
+      mode: never
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+
+jwt:
+  # HS256 至少需要 256bit 的密钥长度。这里给个够长的默认值，后续你可换成自己的强密钥。
+  secret: change-me-change-me-change-me-change-me-change-me
+  ttl-seconds: 7200
+
+logging:
+  level:
+    com.example.push: info
+

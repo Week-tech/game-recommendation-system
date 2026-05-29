@@ -1,0 +1,29 @@
+# Java / Maven
+Push/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# 本地上传的游戏封面、头像（运行期产生，体积较大）
+Push/uploads/
+
+# Vue
+push-vue/node_modules/
+push-vue/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# 系统与临时
+Thumbs.db
+.DS_Store
+~$*
+*.log
+
+# 环境配置（若你本地单独放了含密码的文件）
+application-local.yml
+application-local.properties
